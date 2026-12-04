@@ -4,3 +4,12 @@
 
 ---
 
+## 📦 What is spring-boot-shopping-web?
+
+spring-boot-shopping-web is a web app designed to help you shop online easily. It works like many online stores: you can browse products, add them to your cart, log in to your account, and manage your orders. This app also supports admin features, like adding or removing products.
+
+It uses popular technologies like Spring Boot for the backend and Thymeleaf for the web pages. The app handles login securely and keeps your shopping cart saved while you browse. It also uses a MySQL database to store product and user information.
+
+Even if you do not know anything about coding, this guide will help you set up and run this app on your computer.
+
+---
