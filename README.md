@@ -49,3 +49,12 @@ On this page, look for the latest release version. Inside the release, download 
 
 1. Click the link above or the badge at the top to open the release page.
 2. Find the latest release; the releases have dates and version numbers.
+3. Under “Assets”, click the file ending with `.jar` to download it to your computer.
+4. Save it to a folder you can easily access, like your Desktop or Downloads folder.
+
+---
+
+## 🛠️ Setting Up the Database
+
+spring-boot-shopping-web stores data in a MySQL database. You need to create a database and set up a user account to connect the app.
+
