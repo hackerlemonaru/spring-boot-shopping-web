@@ -58,3 +58,8 @@ On this page, look for the latest release version. Inside the release, download 
 
 spring-boot-shopping-web stores data in a MySQL database. You need to create a database and set up a user account to connect the app.
 
+Follow these steps:
+
+1. Open your MySQL program or the command line interface.
+2. Log in with your MySQL admin user.
+3. Create a new database for the app with this command:
