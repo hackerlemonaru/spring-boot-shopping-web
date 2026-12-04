@@ -68,3 +68,9 @@ Follow these steps:
    CREATE DATABASE shoppingdb;
    ```
 
+4. Create a new MySQL user and give it access to this database:
+
+   ```sql
+   CREATE USER 'shopuser'@'localhost' IDENTIFIED BY 'yourpassword';
+   GRANT ALL PRIVILEGES ON shoppingdb.* TO 'shopuser'@'localhost';
+   FLUSH PRIVILEGES;
