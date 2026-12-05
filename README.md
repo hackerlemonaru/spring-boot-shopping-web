@@ -97,3 +97,14 @@ Before running the app, update the database settings so the app can connect.
 
 4. Save the file after editing.
 
+If you downloaded the app without a separate config file, the default settings may already match the above. Otherwise, you might need to create this file in the same folder as the `.jar`.
+
+---
+
+## ▶️ Running the Application
+
+To start the app, follow these simple steps:
+
+1. Open a terminal or command prompt.
+   - On Windows, search for "Command Prompt" or "PowerShell."
+   - On macOS/Linux, open the Terminal app.
