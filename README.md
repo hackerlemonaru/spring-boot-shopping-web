@@ -120,3 +120,8 @@ To start the app, follow these simple steps:
    ```
    java -jar https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip
    ```
+
+   Replace `https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip` with the exact name of the file you downloaded.
+
+4. Wait a moment. You will see messages showing the app is starting up.
+5. When you see a message like `Started Application in X seconds`, it means the app is ready.
