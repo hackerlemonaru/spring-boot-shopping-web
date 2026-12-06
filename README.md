@@ -125,3 +125,10 @@ To start the app, follow these simple steps:
 
 4. Wait a moment. You will see messages showing the app is starting up.
 5. When you see a message like `Started Application in X seconds`, it means the app is ready.
+
+---
+
+## 🌐 Accessing the Web App
+
+Once the app is running, use any web browser (Chrome, Firefox, Edge, Safari) to open the app:
+
