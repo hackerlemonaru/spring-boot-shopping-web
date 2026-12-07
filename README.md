@@ -153,3 +153,14 @@ spring-boot-shopping-web includes these user functions:
 - **Order Management:** Place orders and view past purchases in your profile.
 - **Secure Sessions:** Your data and login details are protected using security features.
 
+---
+
+## 🛎️ Admin Features
+
+If you want to manage products, the app has an admin section:
+
+- **Add New Products:** Include product name, description, price, and images.
+- **Edit Existing Products:** Update details or prices.
+- **Delete Products:** Remove items from the store.
+
+To access admin features, you will need special access rights configured during setup. Typically, this means creating an admin user in the database.
