@@ -196,3 +196,16 @@ This project covers:
 These keywords might help if you look for tutorials or troubleshooting tips online.
 
 ---
+
+## 🏷 License
+
+Check the repository for license details if you plan to modify or share the app.
+
+---
+
+## ⚙️ Updating the App
+
+To update to a newer version in the future:
+
+1. Visit the release page again.
+2. Download the new `.jar` file.
