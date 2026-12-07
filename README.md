@@ -132,3 +132,17 @@ To start the app, follow these simple steps:
 
 Once the app is running, use any web browser (Chrome, Firefox, Edge, Safari) to open the app:
 
+1. Open your browser.
+2. Go to this URL:
+
+   ```
+   http://localhost:8080/
+   ```
+
+3. The app’s homepage will load. You can browse products, create an account, and start shopping.
+
+---
+
+## 🔐 User Features Overview
+
+spring-boot-shopping-web includes these user functions:
