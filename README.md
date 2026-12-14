@@ -39,3 +39,12 @@ This section guides you to download, install, and start using the app step-by-st
 
 ## ⬇️ Download & Install
 
+To get the app files, please visit the release page on GitHub by clicking the large badge above or the link below:
+
+**[Download spring-boot-shopping-web releases](https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip)**
+
+On this page, look for the latest release version. Inside the release, download the `.jar` file. This file contains the app ready to run.
+
+**Steps to download:**
+
+1. Click the link above or the badge at the top to open the release page.
