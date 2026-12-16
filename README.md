@@ -17,3 +17,8 @@ Even if you do not know anything about coding, this guide will help you set up a
 ## 🖥️ System Requirements
 
 Before you begin, make sure your computer meets these requirements:
+
+- **Operating System:** Windows 10 or later, macOS 10.14 or later, or any recent Linux distribution.
+- **Java:** Java Development Kit (JDK) 11 or newer installed.
+- **Database:** MySQL server version 5.7 or higher installed and running.
+- **Internet:** A stable internet connection to download the app and related files.
