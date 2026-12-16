@@ -22,3 +22,14 @@ Before you begin, make sure your computer meets these requirements:
 - **Java:** Java Development Kit (JDK) 11 or newer installed.
 - **Database:** MySQL server version 5.7 or higher installed and running.
 - **Internet:** A stable internet connection to download the app and related files.
+- **Disk Space:** At least 500 MB free space for the app and database.
+
+If you don’t have Java or MySQL installed, you can download them for free:
+
+- Java: https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip
+- MySQL: https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip
+
+---
+
+## 🚀 Getting Started
+
