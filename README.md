@@ -78,3 +78,8 @@ Follow these steps:
 
 5. Replace `yourpassword` with a password you will remember.
 6. Keep note of the database name (`shoppingdb`), username (`shopuser`), and password for later.
+
+---
+
+## ⚙️ Configuring the Application
+
