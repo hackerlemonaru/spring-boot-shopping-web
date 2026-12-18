@@ -105,3 +105,15 @@ If you downloaded the app without a separate config file, the default settings m
 
 To start the app, follow these simple steps:
 
+1. Open a terminal or command prompt.
+   - On Windows, search for "Command Prompt" or "PowerShell."
+   - On macOS/Linux, open the Terminal app.
+2. Navigate to the folder where you saved the `.jar` file.
+   - For example, if it’s on your Desktop, type:
+
+     ```
+     cd Desktop
+     ```
+
+3. Run this command to start the app:
+
