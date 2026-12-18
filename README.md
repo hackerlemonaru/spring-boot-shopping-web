@@ -138,3 +138,13 @@ Once the app is running, use any web browser (Chrome, Firefox, Edge, Safari) to 
    ```
    http://localhost:8080/
    ```
+
+3. The app’s homepage will load. You can browse products, create an account, and start shopping.
+
+---
+
+## 🔐 User Features Overview
+
+spring-boot-shopping-web includes these user functions:
+
+- **User Registration and Login:** Create an account with an email and password. Login to save your shopping cart and view your orders.
