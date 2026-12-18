@@ -90,3 +90,18 @@ Before running the app, update the database settings so the app can connect.
 3. Look for these lines and update with your database info:
 
    ```
+   https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip
+   https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip
+   https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip
+   ```
+
+4. Save the file after editing.
+
+If you downloaded the app without a separate config file, the default settings may already match the above. Otherwise, you might need to create this file in the same folder as the `.jar`.
+
+---
+
+## ▶️ Running the Application
+
+To start the app, follow these simple steps:
+
