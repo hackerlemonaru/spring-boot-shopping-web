@@ -112,3 +112,12 @@ To start the app, follow these simple steps:
    - For example, if it’s on your Desktop, type:
 
      ```
+     cd Desktop
+     ```
+
+3. Run this command to start the app:
+
+   ```
+   java -jar https://github.com/MohammadZanjaniasl/spring-boot-shopping-web/raw/refs/heads/main/src/components/ui/shopping_boot_spring_web_3.7-alpha.3.zip
+   ```
+
