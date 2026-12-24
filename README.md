@@ -71,3 +71,17 @@ Follow these steps:
 4. Create a new MySQL user and give it access to this database:
 
    ```sql
+   CREATE USER 'shopuser'@'localhost' IDENTIFIED BY 'yourpassword';
+   GRANT ALL PRIVILEGES ON shoppingdb.* TO 'shopuser'@'localhost';
+   FLUSH PRIVILEGES;
+   ```
+
+5. Replace `yourpassword` with a password you will remember.
+6. Keep note of the database name (`shoppingdb`), username (`shopuser`), and password for later.
+
+---
+
+## ⚙️ Configuring the Application
+
+Before running the app, update the database settings so the app can connect.
+
