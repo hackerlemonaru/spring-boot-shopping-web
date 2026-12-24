@@ -61,3 +61,13 @@ spring-boot-shopping-web stores data in a MySQL database. You need to create a d
 Follow these steps:
 
 1. Open your MySQL program or the command line interface.
+2. Log in with your MySQL admin user.
+3. Create a new database for the app with this command:
+
+   ```sql
+   CREATE DATABASE shoppingdb;
+   ```
+
+4. Create a new MySQL user and give it access to this database:
+
+   ```sql
