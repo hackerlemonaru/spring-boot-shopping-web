@@ -187,3 +187,17 @@ If you run into problems, check these common issues:
 
 ---
 
+## 📂 Topics and Keywords
+
+This project covers:
+
+`ecommerce`, `full-stack`, `java`, `mysql`, `shopping-cart`, `spring-boot`, `spring-security`, `thymeleaf`, `web-application-security`
+
+These keywords might help if you look for tutorials or troubleshooting tips online.
+
+---
+
+## 🏷 License
+
+Check the repository for license details if you plan to modify or share the app.
+
