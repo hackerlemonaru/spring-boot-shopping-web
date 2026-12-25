@@ -165,3 +165,8 @@ If you want to manage products, the app has an admin section:
 
 To access admin features, you will need special access rights configured during setup. Typically, this means creating an admin user in the database.
 
+---
+
+## ⚠️ Troubleshooting
+
+If you run into problems, check these common issues:
