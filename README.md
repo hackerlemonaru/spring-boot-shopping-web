@@ -201,3 +201,9 @@ These keywords might help if you look for tutorials or troubleshooting tips onli
 
 Check the repository for license details if you plan to modify or share the app.
 
+---
+
+## ⚙️ Updating the App
+
+To update to a newer version in the future:
+
